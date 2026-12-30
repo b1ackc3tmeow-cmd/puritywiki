@@ -45,6 +45,7 @@ details h3::before{content:counter(h3) ". "}
 input,select,button{font:inherit}
 @media(max-width:640px){main{margin:0;border:0;border-radius:0;padding:16px}.info{float:none;width:100%;margin:12px 0}}
 .t-wrap{max-width:420px;margin:12px auto;text-align:center}
+@media(min-width:700px){.t-wrap{max-width:min(640px,max(420px,80vh))}.tile span{font-size:16px}}
 .t-bar{display:flex;gap:14px;justify-content:center;align-items:center}
 #t-new{border:0;border-radius:8px;background:var(--main);color:#fff;padding:5px 14px;cursor:pointer}
 #t-board{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px;background:var(--navy);border-radius:12px;touch-action:none;user-select:none;cursor:grab}
